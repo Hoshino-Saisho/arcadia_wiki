@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1795907626500,
+  "updatedAt": 1795907847812,
   "site": {
     "title": "理想乡 百科",
     "subtitle": "《理想乡》世界观资料库",
@@ -491,6 +491,42 @@
           "summary_en": "",
           "aliases": [],
           "aliases_en": []
+        },
+        {
+          "id": "pn02c7u",
+          "title": "三支柱",
+          "title_en": "",
+          "summary": "",
+          "spoiler": 0,
+          "sections": [
+            {
+              "id": "slonyia",
+              "title": "公平的法则",
+              "title_en": "",
+              "level": 2,
+              "spoiler": 0,
+              "body": "理智会选择拥有最优的论点，会根据双方在辩论上的胜负给予削弱或者强化",
+              "body_en": ""
+            },
+            {
+              "id": "s0hwlij",
+              "title": "自由的法则",
+              "title_en": "",
+              "level": 2,
+              "spoiler": 0,
+              "body": "意志会选择那些坚持不懈的意识，哪怕论点并不强，也会让他们坚持存在",
+              "body_en": ""
+            },
+            {
+              "id": "sieagck",
+              "title": "谨慎的法则",
+              "title_en": "",
+              "level": 2,
+              "spoiler": 0,
+              "body": "本能会选择那些能够改变世界的愿望，将那些愿望压制成可控的法则，并让他们成为序列（因此，每一位序列都能成为人神）",
+              "body_en": ""
+            }
+          ]
         }
       ],
       "title_en": "World Basics",
